@@ -2,7 +2,6 @@ Work with this Repo?
 
 1. Download AndroidSDK
 Direct Link: http://dl.google.com/android/installer_r24.4.1-windows.exe
-
 Or from: http://developer.android.com/sdk/installing/index.html?pkg=tools
 
 2. Install to: "C:\androisSDK\"
